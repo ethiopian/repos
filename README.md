@@ -82,7 +82,8 @@ This repository is a collection of repos that are concerned with developing Ethi
  * [DEVS.et](https://github.com/devs-et/devs-et-web) a community platform for Ethiopian developers
  * [org-auto-tangle](https://github.com/yilkalargaw/org-auto-tangle) an emacs package to automatically and asynchronously tangle code in an org file
   
----
+ * [cheki](https://github.com/1RB/cheki) Verify Ethiopian bank and mobile money receipts (CBE, BOA, Dashen, Awash, Amhara and more) with the issuing bank. Website, REST API and SDKs
+ ---
 
 # Contribution
 Feel free to contribute to this repo.
