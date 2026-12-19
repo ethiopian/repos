@@ -1,0 +1,56 @@
+---
+# Checks the links in the list. Pull requests that change Markdown fail on a
+# broken link. The weekly run opens (or updates) a "Broken links" issue
+# instead of failing, so link rot gets noticed.
+name: Links
+
+on:
+  pull_request:
+    paths:
+      - "**.md"
+      - ".github/workflows/links.yml"
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  links:
+    name: Check links
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          # telegram.me blocks automated requests; 429 means rate limited.
+          args: >-
+            --no-progress
+            --max-retries 3
+            --accept 200..=299,429
+            --exclude 'telegram\.me'
+            './*.md'
+          fail: ${{ github.event_name == 'pull_request' }}
+
+      - name: Open or update the broken links issue
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Broken links"
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --body-file lychee/out.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file lychee/out.md
+          fi
