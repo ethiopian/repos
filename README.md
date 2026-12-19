@@ -1,90 +1,102 @@
-
-Useful Projects (Repos) related to Ethiopia
-==============================
+# Useful Projects (Repos) related to Ethiopia
 
 This repository is a collection of repos that are concerned with developing Ethiopian related apps, chatbots, APIs, AI, etc.
 
+Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first.
+
 ## Table of Contents
 
-#### [](#localization)Localization
-  * [Amharic-Keyboard](https://github.com/dawityise/Amharic-Keyboard) jQuery plugin for Amharic keyboard support onlinei
-  * [Amharic-transliteration](https://github.com/dohliam/amharic-transliteration) A JavaScript-based converter for transliterating Amharic text into  Latin characters
-  * [En2am](https://github.com/misgeatgit/en2am) Yet another way to type amharic on standard english keyboard.
-  * [EthiopicWeb](https://github.com/tedinega/EthiopicWeb) Map English characters to Ethiopic phonetics
-  * [Geezer](https://github.com/moe-szyslak/Geezer) Converts Arabic numerals to Geez
-  * [geezify-php](https://github.com/geezify/geezify-php) This package is a library to convert ascii number like '3456' to geez number '፴፬፻፶፮' and vise versa.
-  * [geezify-js](https://github.com/geezify/geezify-js) This package is a library to convert ascii number like '3456' to geez number '፴፬፻፶፮' and vise versa. 
-  * [geezify-rb](https://github.com/yilkalargaw/Geezify-rb.git) a ruby gem to convert ascii number like '3456' to geez number '፴፬፻፶፮' and vise versa. 
-  * [geezify-lua](https://github.com/yilkalargaw/geezify-lua) a lua rock to convert ascii number like '3456' to geez number '፴፬፻፶፮' and vise versa. 
-  * [Ime](https://github.com/menzew/input-method-editor-for-am_ET) (Java) Input Method for am_et. Simple algorithm, portable code.
-  * [Magento-translation-am](https://github.com/admasethiopia/magento-translation-am) [Majento](https://magento.com/) 1.7.0.2 Amharic Translation
-  * [HornMorpho2.5](https://github.com/adamsamson/HornMorpho2.5) HORNMORPHO is a Python program that analyzes Amharic, Oromo, and Tigrinya words into their constituent morphemes (meaningful parts) and generates words, given a root or stem and a representation of the word’s grammatical structure.
-  * [Sleeboard](https://github.com/sleeboard/sleeboard) An Amharic keyboard to add to your website.
+- [Localization](#localization)
+- [Calendar](#calendar)
+- [Ethiopic Data](#ethiopic-data)
+- [Payments](#payments)
+- [Telegram Bots](#telegram-bots)
+- [Android Apps](#android-apps)
+- [GitHub Organizations](#github-organizations)
+- [Other Apps](#other-apps)
+- [Contribution](#contribution)
 
----
+## Localization
 
-#### [](#calendar)Calendar
-  * [calender](https://github.com/andegna/calender) If you ever want to convert Ethiopian Calender to any other calender system (like the Gregorian Calender)
-  * [EC.js](https://github.com/b3rew/EC.Js) Ethiopian calendar (የኢትዮጲያ የቀን መቁጠሪያ) for Javascript (yet another one)
-  * [Ethiopic-Calendar](https://github.com/moe-szyslak/Ethiopic-Calendar) JavaScript implementation of [Beyene-Kudlek](http://geez.org/Calendars/) algorithm.
-  * [ethiopic_calendar](https://github.com/vtprepo/ethiopic_calendar) Ruby Ethiopian Calendar module. To change to and from Gregorian to Ethiopic date versions 
-  * [ken.js](https://github.com/Miqe/ken.js) Ethiopian Date converter that works for the browser and node.js 
-  * [Zemen](https://github.com/m3hari/zemen) Ethiopian Calander - የኢትዮጲያ የቀን መቁጠሪያ Library
-  * [EthiopianChronology](https://github.com/andegna/EthiopianChronology) EthiopianChronology is simply a library designed based on the extensible **JDK 8** new date and time API. Using the Ethiopic.org Calender Class underneath.
-  * [Ameshash](https://github.com/askual/ameshash) Ethiopian Calender plugin for wordpress.
+- [Amharic-Keyboard](https://github.com/dawityise/Amharic-Keyboard) - jQuery plugin for Amharic keyboard support online.
+- [Amharic-Tokenizer](https://github.com/sefineh-ai/Amharic-Tokenizer) - Syllable-aware BPE tokenizer for the Amharic language (አማርኛ).
+- [Amharic-transliteration](https://github.com/dohliam/amharic-transliteration) - JavaScript converter for transliterating Amharic text into Latin characters.
+- [en2am](https://github.com/misgeatgit/en2am) - Yet another way to type Amharic on a standard English keyboard.
+- [EthiopicWeb](https://github.com/tedinega/EthiopicWeb) - Map English characters to Ethiopic phonetics.
+- [Fidel](https://github.com/nypava/Fidel) - Python package that transliterates Latin characters to Ge'ez characters and back.
+- [Geezer](https://github.com/utopiaio/Geezer) - Convert Arabic numerals to Ge'ez numerals.
+- [geezify-js](https://github.com/geezify/geezify-js) - Convert numbers like `3456` to Ge'ez numbers like `፴፬፻፶፮` and back (JavaScript).
+- [geezify-lua](https://github.com/yilkalargaw/geezify-lua) - Convert numbers like `3456` to Ge'ez numbers like `፴፬፻፶፮` and back (Lua rock).
+- [geezify-php](https://github.com/geezify/geezify-php) - Convert numbers like `3456` to Ge'ez numbers like `፴፬፻፶፮` and back (PHP).
+- [geezify-rb](https://github.com/yilkalargaw/Geezify-rb) - Convert numbers like `3456` to Ge'ez numbers like `፴፬፻፶፮` and back (Ruby gem).
+- [HornMorpho](https://github.com/hltdi/HornMorpho) - Morphological analysis and generation for Amharic, Oromo, Tigrinya and other languages of the Horn of Africa.
+- [magento-translation-am](https://github.com/admas-net/magento-translation-am) - Amharic translation for Magento 1.7.0.2 (archived).
+- [Sleeboard](https://github.com/sleeboard/sleeboard) - An Amharic keyboard to add to your website.
 
----
+## Calendar
 
-#### [](#ethiopic-data)Ethiopic Data
-  * [Ethiopia LSMS Household Cluster Location ](https://github.com/tessam30/Ethiopia) Ethiopia Rural Socioeconomic Survey (ERSS) Analysis
-  * [Geezorg](https://github.com/geezorg) Digital Resources for the Realm of Ge'ez.
-  * [Dictionaries](https://github.com/admasethiopia/dictionaries) Academy Terms, Professional Terms and other dictionaries.
-  * [Ethiopic-Data](https://github.com/b3rew/ethiopic-data) list of collected Ethiopia related data
-  * [Ethiopian-names](https://github.com/yonihahasis/ethiopian-names) List of 44k unique Ethiopian names in a JSON format.
-  * [Faket](https://github.com/m3hari/faket) A library for generating Ethopic fake data such as names, addresses, and phone numbers
-  * [myethiopia](https://github.com/myethiopia/Ethiopia) Ethiopian Adiminstrative Regions: Prior to 1991 
+- [Abushakir](https://github.com/Nabute/Abushakir) - Dart and Flutter package for the Ethiopian calendar.
+- [Ameshash](https://github.com/askual/ethiopian-calendar) - Ethiopian calendar plugin for WordPress.
+- [calender](https://github.com/andegna/calender) - Convert between the Ethiopian calendar and other calendar systems such as Gregorian (PHP).
+- [EC.js](https://github.com/b3rew/EC.Js) - Ethiopian calendar (የኢትዮጲያ የቀን መቁጠሪያ) for JavaScript.
+- [ethio-european-date-converter](https://github.com/melaku-z/ethio-european-date-converter) - JavaScript libraries and a web app to convert dates to and from the Ethiopian calendar.
+- [ethiocal](https://github.com/yinebebt/ethiocal) - Ethiopian calendar (ባሕረ-ሐሳብ) and date converter for Go.
+- [EthiopianChronology](https://github.com/andegna/chronology) - Ethiopian calendar library built on the JDK 8 date and time API (archived).
+- [Ethiopic-Calendar](https://github.com/utopiaio/Ethiopic-Calendar) - JavaScript implementation of the [Beyene-Kudlek](http://www.geez.org/Calendars/) algorithm.
+- [ethiopic_calendar](https://github.com/vtprepo/ethiopic_calendar) - Ruby module to convert between Gregorian and Ethiopic dates.
+- [ken.js](https://github.com/Miqe/ken.js) - Ethiopian date converter for the browser and Node.js.
+- [mek-ut-er-ya](https://github.com/frectonz/mek-ut-er-ya) - Rust program for handling Ethiopian calendar dates.
+- [Zemen](https://github.com/m3hari/zemen) - Ethiopian ⇆ Gregorian calendar conversion and formatting library.
 
----
+## Ethiopic Data
 
-#### [](#telegram-bots)[Telegram Bots](https://telegram.org/)
-  * [Amharic-telegram-bot](https://github.com/nathenapse/Amharic-telegram-bot) This is a telegram bot to translate text to amharic [@amharicbot](https://telegram.me/AmharicBot)
-  * [EdnaBot](https://github.com/ntgx/EdnaBot) Edna Mall Telegram Bot [@ednabot](https://telegram.me/EdnaBot)
-  * [EtMDB Telegram Bot](https://github.com/etmdb/telegrambot) Ethiopian movie database (EtMDB) telegram bot to access the movies, artists, companies & cinemas metadata, and many more [@etmdbbot](https://telegram.me/etmdb)
-  * [Nooice](https://github.com/moe-szyslak/Nooice) Telegram Bot @NooiceBot that speaks NOOICE, also does some other less important stuff too 😒. Nearest 🏧 (with moderation handled inside Telegram), Today's Date in Ethiopic, and Geez Converter. [@NooiceBot](https://telegram.me/NooiceBot)
-  * [RansomEmojiBot](https://github.com/ntgx/RansomEmojiBot) Telegram bot that generates ransom note using emoji [@RansomEmojiBot](https://telegram.me/RansomEmojiBot)
-  * [Zefen Telegram Bot](https://github.com/b3rew/zefen-bot) Telegram Bot that let you search and play Ethiopian music inside telegram using a beautiful in app music player [@zefenBot](https://telegram.me/zefenBot)
-  * [Snt birr new bot](https://github.com/askual/Sint-birr-nw-bot) A Telegram bot that tells you the price/cost of a file before downloading it on mobile data.
+- [Dictionaries](https://github.com/admas-net/dictionaries) - Academy terms, professional terms and other dictionaries.
+- [Ethiopian logos](https://github.com/Chapa-Et/ethiopianlogos) - Free, high-quality vector logos of Ethiopian companies.
+- [ethiopian-names](https://github.com/lehagere/ethiopian-names) - List of 44k unique Ethiopian names in JSON format.
+- [Ethiopic-Data](https://github.com/b3rew/ethiopic-data) - Collected Ethiopia-related data.
+- [myethiopia](https://github.com/myethiopia/Ethiopia) - Ethiopian administrative regions prior to 1991.
 
----
+## Payments
 
-#### [](#android-apps) Android Apps
- * [G12 Matrick App](https://github.com/RhinoSoftware/G12Matric) G12 Matrick App is an application made for android that aims to assist Ethiopian grade 12 students with matrick exam materials to help them prepare for national examination 
- * [Kuwas App](https://github.com/brookmg/kuwas) Android application that provides the latest news and detail about the Ethiopian premier league. Currently available in the google playstore. 
+- [ethiobank_receipts](https://github.com/NahomAl/ethiobank_receipts) - Python library to extract and verify payment receipts from major Ethiopian banks (CBE, Dashen, Awash, BOA, Zemen, Telebirr).
+- [telebirr](https://github.com/eba-alemayehu/telebirr) - Telebirr payment integration helper for Python.
+- [verifier-api](https://github.com/Vixen878/verifier-api) - TypeScript API to verify CBE, Telebirr, Dashen, Bank of Abyssinia and CBEBirr payment receipts by reference number.
 
----
+## Telegram Bots
 
-#### [](#Github-Organizations) Github Organizations
- * [Ge'ez Frontier Foundation](https://github.com/geezorg) A github organization filled with various texts, software and encoding & decoding tools for those needing resorces for working with languages that use the Ge'ez alphabet.
- * [geezify](https://github.com/orgs/geezify) A github organization that contains libraries for geeze number conversion in various programming languages.
+Bots for [Telegram](https://telegram.org/).
 
-----
+- [Amharic-telegram-bot](https://github.com/nathenapse/Amharic-telegram-bot) - Telegram bot that translates text to Amharic ([@amharicbot](https://telegram.me/AmharicBot)).
+- [EdnaBot](https://github.com/ntgx/EdnaBot) - Edna Mall Telegram bot ([@ednabot](https://telegram.me/EdnaBot)).
+- [EtMDB Telegram Bot](https://github.com/etmdb/telegrambot) - Ethiopian Movie Database (EtMDB) bot to browse movies, artists, companies and cinemas ([@etmdbbot](https://telegram.me/etmdb)).
+- [Nooice](https://github.com/utopiaio/Nooice) - Bot that speaks NOOICE, finds the nearest ATM, shows today's date in Ethiopic and converts Ge'ez numerals ([@NooiceBot](https://telegram.me/NooiceBot)).
+- [RansomEmojiBot](https://github.com/ntgx/RansomEmojiBot) - Generates ransom notes using emoji ([@RansomEmojiBot](https://telegram.me/RansomEmojiBot)).
+- [Snt birr new bot](https://github.com/askual/Sint-birr-nw-bot) - Tells you what a file will cost on mobile data before you download it.
+- [Zefen Telegram Bot](https://github.com/b3rew/zefen-bot) - Search and play Ethiopian music inside Telegram ([@zefenBot](https://telegram.me/zefenBot)).
 
-#### [](#other-apps)Other apps
- * [Gus-Petch](https://github.com/moe-szyslak/Gus-Petch) Edna Mall's multiplex unofficial iOS App. Works Offline, Rotten Tomatoes rating, Movie Plot & Trailer video. Built with React and Cordova
- * [ENAD](https://github.com/tderso/enad_app) Rails Ethiopian National Association of the Deaf (ENAD) Application 
- * [EthTransport](https://github.com/dawitnida/EthTransport) Ethiopia Transportations API 
- * [Ethiopia-geostat](https://github.com/JiehuaChen/Ethiopia-geostat) geostatistics codes for mapping using Ethiopia data
- * [Ethiopian Birr Currency Exchange Rate](https://github.com/Minab-Tech/etb-currency-exchange) Ethiopian Birr foreign Currency Exchange rate parser
- * [Ethiopian Birr Currency Exchange API Server](https://github.com/b3rew/etb-currency-exchange) Ethiopian Birr foreign Currency Exchange rate API server
- * [Amharic Spelling corrector](https://github.com/Yididya/amharic_spell_corrector) Amharic Spelling Corrector based on SymSpell - Spelling corrector which is 1 million times faster through Symmetric Delete spelling correction algorithm
- * [Soccer Ethiopia API](https://github.com/brookmg/Soccer-Ethiopia-API) An unofficial Android library used to fetch the latest ethiopian premier league data.
- * [Direct Download Stalker](https://github.com/yilkalargaw/direct_download_stalker) a self hostable file to get optimized search google results for your direct download needs
- * [DEVS.et](https://github.com/devs-et/devs-et-web) a community platform for Ethiopian developers
- * [org-auto-tangle](https://github.com/yilkalargaw/org-auto-tangle) an emacs package to automatically and asynchronously tangle code in an org file
-  
----
+## Android Apps
 
-# Contribution
-Feel free to contribute to this repo.
-The goal is to have as many repos as we can so that other developers can find what they are looking for. 
-If you guys have a [Repository suggestions](https://github.com/ethiopian/repos/issues/new) add a comment.
+- [G12 Matric App](https://github.com/AbelTesfaye/G12Matric) - Helps Ethiopian grade 12 students prepare for the national matric exam.
+- [Kuwas App](https://github.com/brookmg/kuwas) - Latest news and details about the Ethiopian Premier League.
+
+## GitHub Organizations
+
+- [Ge'ez Frontier Foundation](https://github.com/geezorg) - Texts, software, and encoding and decoding tools for languages that use the Ge'ez script.
+- [geezify](https://github.com/geezify) - Libraries for Ge'ez number conversion in several programming languages.
+
+## Other Apps
+
+- [Amharic Spelling Corrector](https://github.com/yididiyan/amharic_spell_corrector) - Amharic spelling corrector based on SymSpell (symmetric delete spelling correction).
+- [DEVS.et](https://github.com/devs-et/devs-et-web) - A community platform for Ethiopian developers.
+- [Direct Download Stalker](https://github.com/yilkalargaw/direct_download_stalker) - Self-hostable page that builds optimized Google searches for direct downloads.
+- [Ethiopia-geostat](https://github.com/JiehuaChen/Ethiopia-geostat) - Geostatistics code for mapping with Ethiopia data.
+- [Ethiopian Birr Currency Exchange API Server](https://github.com/b3rew/etb-currency-exchange) - API server for Ethiopian Birr foreign currency exchange rates.
+- [Ethiopian Birr Currency Exchange Rate](https://github.com/minabtech/etb-currency-exchange) - Parser for Ethiopian Birr foreign currency exchange rates.
+- [EthTransport](https://github.com/etmdb/EthTransport) - Ethiopian transportation API.
+- [Gus-Petch](https://github.com/utopiaio/Gus-Petch) - Unofficial offline iOS app for Edna Mall's multiplex, with ratings, plots and trailers. Built with React and Cordova.
+- [org-auto-tangle](https://github.com/yilkalargaw/org-auto-tangle) - Emacs package to automatically and asynchronously tangle code in an org file.
+- [Soccer Ethiopia API](https://github.com/brookmg/Soccer-Ethiopia-API) - Unofficial Android library to fetch the latest Ethiopian Premier League data (archived).
+
+## Contribution
+
+Contributions are welcome. The goal is to collect as many useful repos as we can so other developers can find what they need. Read the [contributing guidelines](CONTRIBUTING.md) before opening a pull request, or [suggest a repository](https://github.com/ethiopian/repos/issues/new) in an issue.
