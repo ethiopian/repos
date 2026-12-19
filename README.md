@@ -81,6 +81,7 @@ Bots for [Telegram](https://telegram.org/).
 
 ## GitHub Organizations
 
+- [EtMDB](https://github.com/etmdb) - Open source projects from the Ethiopian Movie Database ([etmdb.com](https://etmdb.com)), including its Telegram, Slack and Messenger bots, Postman API collection and EthTransport.
 - [Ge'ez Frontier Foundation](https://github.com/geezorg) - Texts, software, and encoding and decoding tools for languages that use the Ge'ez script.
 - [geezify](https://github.com/geezify) - Libraries for Ge'ez number conversion in several programming languages.
 
