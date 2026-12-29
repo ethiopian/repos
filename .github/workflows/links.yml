@@ -7,7 +7,7 @@ name: Links
 on:
   pull_request:
     paths:
-      - "**.md"
+      - "*.md"
       - ".github/workflows/links.yml"
   schedule:
     - cron: "0 6 * * 1"
@@ -48,7 +48,10 @@ jobs:
         run: |
           title="Broken links"
           number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
-            --search "in:title \"$title\"" --json number --jq '.[0].number')
+            --author "app/github-actions" \
+            --search "in:title \"$title\"" \
+            --json number,title \
+            --jq "[.[] | select(.title == \"$title\")][0].number // empty")
           if [ -n "$number" ]; then
             gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --body-file lychee/out.md
           else
