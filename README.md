@@ -58,6 +58,7 @@ Want to add a project? Read the [contributing guidelines](CONTRIBUTING.md) first
 
 ## Payments
 
+- [cheki](https://github.com/1RB/cheki) - Verify Ethiopian bank and mobile money receipts (CBE, BOA, Dashen, Awash, Amhara and more) with the issuing bank.
 - [ethiobank_receipts](https://github.com/NahomAl/ethiobank_receipts) - Python library to extract and verify payment receipts from major Ethiopian banks (CBE, Dashen, Awash, BOA, Zemen, Telebirr).
 - [telebirr](https://github.com/eba-alemayehu/telebirr) - Telebirr payment integration helper for Python.
 - [verifier-api](https://github.com/Vixen878/verifier-api) - TypeScript API to verify CBE, Telebirr, Dashen, Bank of Abyssinia and CBEBirr payment receipts by reference number.
